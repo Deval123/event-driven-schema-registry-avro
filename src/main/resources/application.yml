@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: event-driven-schema-registry-avro
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    properties:
+      schema:
+        registry:
+          url: http://localhost:8081
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.devalere: INFO
+    org.springframework.kafka: WARN
+    io.confluent: WARN

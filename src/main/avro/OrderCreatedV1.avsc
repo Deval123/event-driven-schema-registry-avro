@@ -1,0 +1,23 @@
+{
+  "type": "record",
+  "name": "OrderCreated",
+  "namespace": "com.devalere.eventdriven.avro.schema",
+  "doc": "Schema V1 : event de creation de commande",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "Identifiant unique de la commande"
+    },
+    {
+      "name": "customerId",
+      "type": "string",
+      "doc": "Identifiant du client"
+    },
+    {
+      "name": "totalAmount",
+      "type": "double",
+      "doc": "Montant total de la commande"
+    }
+  ]
+}
